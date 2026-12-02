@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "org.robotblocks.arduino-uno-r4-minima",
   "name": "Arduino UNO R4 Minima",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": { "name": "Los Grises · GreyForge" },
   "minAppVersion": "0.4.0",
   "description": "Lógica de 5 V. ADC por defecto 10 bits (hasta 14); PWM 8 bits y DAC A0 de 12 bits. USB nativo, Serial1 libre en D0/D1. Probada en hardware con GreyForge.",
@@ -38,7 +38,7 @@
         "name": "Arduino UNO R4 Minima",
         "family": "renesas_uno",
         "description": "Lógica de 5 V. ADC por defecto 10 bits (hasta 14); PWM 8 bits y DAC A0 de 12 bits. USB nativo, Serial1 libre en D0/D1. Probada en hardware con GreyForge.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "analogOutput"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "analogOutput", "servo"],
         "logicLevel": 5,
         "adcBits": 10,
         "pwm": { "bits": 8, "defaultFrequency": 490 },
@@ -67,7 +67,7 @@
           {
             "id": "d3",
             "label": { "es": "D3", "en": "D3" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "3" }
           },
           {
@@ -79,13 +79,13 @@
           {
             "id": "d5",
             "label": { "es": "D5", "en": "D5" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "5" }
           },
           {
             "id": "d6",
             "label": { "es": "D6", "en": "D6" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "6" }
           },
           {
@@ -103,19 +103,19 @@
           {
             "id": "d9",
             "label": { "es": "D9", "en": "D9" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "9" }
           },
           {
             "id": "d10",
             "label": { "es": "D10", "en": "D10" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "10" }
           },
           {
             "id": "d11",
             "label": { "es": "D11", "en": "D11" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "11" }
           },
           {

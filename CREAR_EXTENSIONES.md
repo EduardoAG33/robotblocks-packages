@@ -69,7 +69,7 @@ Un arreglo de bloques. Cada uno:
 
 - **kind**: `command` (instrucción), `reporter` (valor ovalado, con `output` `number`/`string`), `boolean` (hexágono, `output` `boolean`), `loop` (con cuerpo), `event`.
 - **fields** son fijos (menús, pines, nombres, números literales); **inputs** aceptan otros bloques (`number`, `string`, `boolean`, `value`, `statement`). Cada uno aparece una vez en la etiqueta como `%NOMBRE`, en español y en inglés.
-- Menús: `"options": [{ "label": { "es": "rojo", "en": "red" }, "value": "red" }]`. Pines: `reference.kind` `resource` con capacidades (`digitalInput`, `digitalOutput`, `pwm`, `analogInput`…). Filas con nombre: `variadic.row` y, en los demás bloques, `reference.kind` `row` (copia `control-pid`).
+- Menús: `"options": [{ "label": { "es": "rojo", "en": "red" }, "value": "red" }]`. Pines: `reference.kind` `resource` con capacidades (`digitalInput`, `digitalOutput`, `pwm`, `servo`, `analogInput`…). Filas con nombre: `variadic.row` y, en los demás bloques, `reference.kind` `row` (copia `control-pid`).
 - **generators** por destino: `micropython` (ESP32), `arduino` (C++) y `pybricks` (SPIKE y EV3). Si falta un destino, las tarjetas de ese lenguaje dan un error al generar: dilo en el README. Cada uno lleva `statement` o `expression` y, si hace falta, `imports`/`includes`/`globals`/`setup` (se escriben una sola vez aunque haya muchos bloques).
 - Sustituciones: `{CAMPO}` y `{ENTRADA}`, `{BLOCK_ID}` para errores, `{ADC_MAX}`, `{PWM_MAX}`, `{I2C_BUS}`, `{UART_PORT}`; en filas `{GRUPO}`, `{GRUPO_COUNT}`, `{GRUPO_OFFSET}`, `{GRUPO_TOTAL}`.
 

@@ -8,7 +8,7 @@
       "en": "servo on pin %PIN to %ANGLE degrees"
     },
     "kind": "command",
-    "requiredCapabilities": ["pwm"],
+    "requiredCapabilities": ["servo"],
     "fields": [
       {
         "name": "PIN",
@@ -16,7 +16,7 @@
         "default": "",
         "reference": {
           "kind": "resource",
-          "capabilities": ["pwm"]
+          "capabilities": ["servo"]
         }
       }
     ],
@@ -67,7 +67,7 @@
       "en": "release servo on pin %PIN"
     },
     "kind": "command",
-    "requiredCapabilities": ["pwm"],
+    "requiredCapabilities": ["servo"],
     "fields": [
       {
         "name": "PIN",
@@ -75,7 +75,7 @@
         "default": "",
         "reference": {
           "kind": "resource",
-          "capabilities": ["pwm"]
+          "capabilities": ["servo"]
         }
       }
     ],

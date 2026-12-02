@@ -21,7 +21,7 @@ Plantillas declarativas, sin código ejecutable en el paquete. Se mantienen las 
 
 En ESP32 (core Arduino 3.x), usa LEDC del núcleo sin biblioteca adicional: `ledcAttach(pin, 50, 14)` al primer movimiento, `ledcWrite(pin, duty)` para pulsos de 500…2500 μs cada 20000 μs y `ledcDetach(pin)` al soltar. Los bloques del mismo pin comparten el canal y vuelven a activarlo al mover después de soltar. Si no hay canal disponible, se informa «No se pudo activar el servo». XIAO ESP32-S3: compila con el core 3.3.12; falta probarlo con un servo real.
 
-En las demás tarjetas incluye Servo.h: ángulo limitado a 0…180, pulsos de 500…2500 μs, detach al soltar y attach al volver a mover. Se conserva la selección de pines PWM del bloque MicroPython aunque Servo admite otros GPIO.
+En las demás tarjetas incluye Servo.h: ángulo limitado a 0…180, pulsos de 500…2500 μs, detach al soltar y attach al volver a mover. El menú de pin muestra los pines que la tarjeta marca con la capacidad `servo`: en casi todas son los mismos pines PWM, y en la GIGA son todos los digitales (D0–D75 y A0–A7), porque Servo/src/mbed genera el pulso por software con `DigitalOut` y `Ticker`.
 
 UNO/Nano: instala la biblioteca oficial Arduino Servo si falta. Usa Timer1 y entra en conflicto con analogWrite en D9/D10; el generador rechaza esa combinación. GIGA: el core define ARDUINO_ARCH_MBED y selecciona Servo/src/mbed; Servo 1.3.0 no lista mbed_giga en library.properties, por lo que Arduino IDE puede mostrar una advertencia de arquitectura. Teensy 4.0/4.1: usa Servo incluida con Teensyduino; PJRC declara ambos modelos y ausencia de conflicto con analogWrite. No se instala otra biblioteca.
 
@@ -36,6 +36,6 @@ Fuentes: [Servo oficial: API y advertencia de timers](https://github.com/arduino
 
 ## English
 
-50 Hz servos on a PWM pin, with angles clamped to 0–180° and 500–2500 μs pulses. Connect the signal to the selected pin, power the servo from an external 5 V supply and share ground with the board. The move block starts or updates the servo; release stops the pulses.
+50 Hz servos on any pin the board marks with the `servo` capability (its PWM pins on most boards; every digital pin on the GIGA), with angles clamped to 0–180° and 500–2500 μs pulses. Connect the signal to the selected pin, power the servo from an external 5 V supply and share ground with the board. The move block starts or updates the servo; release stops the pulses.
 
 ESP32 with Arduino core 3.x uses the built-in LEDC API at 50 Hz and 14 bits, without an extra library. Blocks on the same pin share one channel. Release detaches it; moving again reattaches it. Other boards keep using Servo.h. XIAO ESP32-S3 builds with core 3.3.12; testing with a real servo is pending.

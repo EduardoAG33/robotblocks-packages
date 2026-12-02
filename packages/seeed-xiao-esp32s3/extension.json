@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "org.robotblocks.seeed-xiao-esp32s3",
   "name": "Seeed Studio XIAO ESP32-S3",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": {
     "name": "Los Grises · GreyForge"
   },
@@ -47,7 +47,7 @@
         "name": "Seeed Studio XIAO ESP32-S3",
         "family": "esp32s3",
         "description": "Lógica de 3.3 V, NO tolerante a 5 V. USB nativo sin CH340. MicroPython ESP32_GENERIC_S3 spiram-oct por Web Serial y C++; LED GPIO21 activo en bajo. C++ probado en hardware con GreyForge; MicroPython pendiente de prueba física.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
         "logicLevel": 3.3,
         "adcBits": 12,
         "pwm": {
@@ -70,7 +70,7 @@
               "es": "D0 / A0 · GPIO1",
               "en": "D0 / A0 · GPIO1"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "1",
               "arduino": "1"
@@ -83,7 +83,7 @@
               "es": "D1 / A1 · GPIO2",
               "en": "D1 / A1 · GPIO2"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "2",
               "arduino": "2"
@@ -96,7 +96,7 @@
               "es": "D2 / A2 · GPIO3",
               "en": "D2 / A2 · GPIO3"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "3",
               "arduino": "3"
@@ -110,7 +110,7 @@
               "es": "D3 / A3 · GPIO4",
               "en": "D3 / A3 · GPIO4"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "4",
               "arduino": "4"
@@ -123,7 +123,7 @@
               "es": "D4 / A4 · GPIO5",
               "en": "D4 / A4 · GPIO5"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "5",
               "arduino": "5"
@@ -136,7 +136,7 @@
               "es": "D5 / A5 · GPIO6",
               "en": "D5 / A5 · GPIO6"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "6",
               "arduino": "6"
@@ -149,7 +149,7 @@
               "es": "D6 / TX · GPIO43",
               "en": "D6 / TX · GPIO43"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": {
               "micropython": "43",
               "arduino": "43"
@@ -162,7 +162,7 @@
               "es": "D7 / RX · GPIO44",
               "en": "D7 / RX · GPIO44"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": {
               "micropython": "44",
               "arduino": "44"
@@ -175,7 +175,7 @@
               "es": "D8 / A8 · GPIO7",
               "en": "D8 / A8 · GPIO7"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "7",
               "arduino": "7"
@@ -188,7 +188,7 @@
               "es": "D9 / A9 · GPIO8",
               "en": "D9 / A9 · GPIO8"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "8",
               "arduino": "8"
@@ -201,7 +201,7 @@
               "es": "D10 / A10 · GPIO9",
               "en": "D10 / A10 · GPIO9"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": {
               "micropython": "9",
               "arduino": "9"
@@ -214,7 +214,7 @@
               "es": "USER_LED · GPIO21",
               "en": "USER_LED · GPIO21"
             },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": {
               "micropython": "21",
               "arduino": "21"

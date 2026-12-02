@@ -101,8 +101,8 @@
   "lists": [],
   "projectSettings": { "locale": "es", "units": "metric" },
   "extensions": [
-    { "id": "org.robotblocks.seeed-xiao-esp32s3", "version": "0.3.0" },
-    { "id": "org.robotblocks.servos", "version": "1.2.0" }
+    { "id": "org.robotblocks.seeed-xiao-esp32s3", "version": "0.4.0" },
+    { "id": "org.robotblocks.servos", "version": "1.3.0" }
   ],
   "editor": {
     "adapter": "scratch-blocks",
@@ -147,7 +147,7 @@
             "name": "PIN",
             "type": "string",
             "default": "",
-            "reference": { "kind": "resource", "capabilities": ["pwm"] }
+            "reference": { "kind": "resource", "capabilities": ["servo"] }
           }
         ],
         "inputs": [{ "name": "ANGLE", "type": "number", "default": 90, "slider": { "min": 0, "max": 180 } }],
@@ -156,7 +156,7 @@
           "es": "Ángulo de 0 a 180; valores fuera de rango se limitan. Servo de 50 Hz (SG90, MG90S, MG996R). Aliméntalo con 5 V externos y une las tierras.",
           "en": "Angle from 0 to 180; out-of-range values are clamped. 50 Hz servo (SG90, MG90S, MG996R). Supply external 5 V and connect the grounds."
         },
-        "requiredCapabilities": ["pwm"],
+        "requiredCapabilities": ["servo"],
         "generators": {
           "micropython": {
             "canFail": false,
@@ -188,7 +188,7 @@
             "name": "PIN",
             "type": "string",
             "default": "",
-            "reference": { "kind": "resource", "capabilities": ["pwm"] }
+            "reference": { "kind": "resource", "capabilities": ["servo"] }
           }
         ],
         "inputs": [],
@@ -197,7 +197,7 @@
           "es": "Deja de enviar pulsos: el servo ya no mantiene su posición. Servo de 50 Hz (SG90, MG90S, MG996R). Aliméntalo con 5 V externos y une las tierras.",
           "en": "Stops sending pulses: the servo no longer holds its position. 50 Hz servo (SG90, MG90S, MG996R). Supply external 5 V and connect the grounds."
         },
-        "requiredCapabilities": ["pwm"],
+        "requiredCapabilities": ["servo"],
         "generators": {
           "micropython": {
             "canFail": false,

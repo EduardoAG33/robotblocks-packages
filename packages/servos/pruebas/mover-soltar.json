@@ -20,7 +20,7 @@
       "PIN": "d3"
     },
     "arduino-giga-r1": {
-      "PIN": "d3"
+      "PIN": "d30"
     },
     "teensy-40": {
       "PIN": "d3"

@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "org.robotblocks.arduino-giga-r1",
   "name": "Arduino GIGA R1 WiFi",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": { "name": "Los Grises · GreyForge" },
   "minAppVersion": "0.4.0",
   "description": "Lógica de 3.3 V; NO tolerante a 5 V. LED RGB integrado (LEDR/LEDG/LEDB), activo en bajo. ADC leído a 10 bits y PWM de 8 bits por defecto. Probada en hardware con GreyForge.",
@@ -44,7 +44,7 @@
         "name": "Arduino GIGA R1 WiFi",
         "family": "mbed_giga",
         "description": "Lógica de 3.3 V; NO tolerante a 5 V. LED RGB integrado (LEDR/LEDG/LEDB), activo en bajo. ADC leído a 10 bits y PWM de 8 bits por defecto.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
         "logicLevel": 3.3,
         "adcBits": 10,
         "pwm": { "bits": 8, "defaultFrequency": 500 },
@@ -53,533 +53,533 @@
           {
             "id": "d0",
             "label": { "es": "D0", "en": "D0" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "0" },
             "notes": "UART hardware; la serie USB usa un puerto independiente."
           },
           {
             "id": "d1",
             "label": { "es": "D1", "en": "D1" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "1" },
             "notes": "UART hardware; la serie USB usa un puerto independiente."
           },
           {
             "id": "d2",
             "label": { "es": "D2", "en": "D2" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "2" }
           },
           {
             "id": "d3",
             "label": { "es": "D3", "en": "D3" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "3" }
           },
           {
             "id": "d4",
             "label": { "es": "D4", "en": "D4" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "4" }
           },
           {
             "id": "d5",
             "label": { "es": "D5", "en": "D5" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "5" }
           },
           {
             "id": "d6",
             "label": { "es": "D6", "en": "D6" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "6" }
           },
           {
             "id": "d7",
             "label": { "es": "D7", "en": "D7" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "7" }
           },
           {
             "id": "d8",
             "label": { "es": "D8", "en": "D8" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "8" },
             "notes": "I2C Wire2: SCL"
           },
           {
             "id": "d9",
             "label": { "es": "D9", "en": "D9" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "9" },
             "notes": "I2C Wire2: SDA"
           },
           {
             "id": "d10",
             "label": { "es": "D10", "en": "D10" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "10" }
           },
           {
             "id": "d11",
             "label": { "es": "D11", "en": "D11" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "11" }
           },
           {
             "id": "d12",
             "label": { "es": "D12", "en": "D12" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "12" }
           },
           {
             "id": "d13",
             "label": { "es": "D13", "en": "D13" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "13" }
           },
           {
             "id": "d14",
             "label": { "es": "D14", "en": "D14" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "14" }
           },
           {
             "id": "d15",
             "label": { "es": "D15", "en": "D15" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "15" }
           },
           {
             "id": "d16",
             "label": { "es": "D16", "en": "D16" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "16" }
           },
           {
             "id": "d17",
             "label": { "es": "D17", "en": "D17" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "17" }
           },
           {
             "id": "d18",
             "label": { "es": "D18", "en": "D18" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "18" }
           },
           {
             "id": "d19",
             "label": { "es": "D19", "en": "D19" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "19" }
           },
           {
             "id": "d20",
             "label": { "es": "D20", "en": "D20" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "20" },
             "notes": "I2C Wire: SDA"
           },
           {
             "id": "d21",
             "label": { "es": "D21", "en": "D21" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "21" },
             "notes": "I2C Wire: SCL"
           },
           {
             "id": "d22",
             "label": { "es": "D22", "en": "D22" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "22" }
           },
           {
             "id": "d23",
             "label": { "es": "D23", "en": "D23" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "23" }
           },
           {
             "id": "d24",
             "label": { "es": "D24", "en": "D24" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "24" }
           },
           {
             "id": "d25",
             "label": { "es": "D25", "en": "D25" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "25" }
           },
           {
             "id": "d26",
             "label": { "es": "D26", "en": "D26" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "26" }
           },
           {
             "id": "d27",
             "label": { "es": "D27", "en": "D27" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "27" }
           },
           {
             "id": "d28",
             "label": { "es": "D28", "en": "D28" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "28" }
           },
           {
             "id": "d29",
             "label": { "es": "D29", "en": "D29" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "29" }
           },
           {
             "id": "d30",
             "label": { "es": "D30", "en": "D30" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "30" }
           },
           {
             "id": "d31",
             "label": { "es": "D31", "en": "D31" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "31" }
           },
           {
             "id": "d32",
             "label": { "es": "D32", "en": "D32" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "32" }
           },
           {
             "id": "d33",
             "label": { "es": "D33", "en": "D33" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "33" }
           },
           {
             "id": "d34",
             "label": { "es": "D34", "en": "D34" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "34" }
           },
           {
             "id": "d35",
             "label": { "es": "D35", "en": "D35" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "35" }
           },
           {
             "id": "d36",
             "label": { "es": "D36", "en": "D36" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "36" }
           },
           {
             "id": "d37",
             "label": { "es": "D37", "en": "D37" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "37" }
           },
           {
             "id": "d38",
             "label": { "es": "D38", "en": "D38" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "38" }
           },
           {
             "id": "d39",
             "label": { "es": "D39", "en": "D39" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "39" }
           },
           {
             "id": "d40",
             "label": { "es": "D40", "en": "D40" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "40" }
           },
           {
             "id": "d41",
             "label": { "es": "D41", "en": "D41" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "41" }
           },
           {
             "id": "d42",
             "label": { "es": "D42", "en": "D42" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "42" }
           },
           {
             "id": "d43",
             "label": { "es": "D43", "en": "D43" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "43" }
           },
           {
             "id": "d44",
             "label": { "es": "D44", "en": "D44" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "44" }
           },
           {
             "id": "d45",
             "label": { "es": "D45", "en": "D45" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "45" }
           },
           {
             "id": "d46",
             "label": { "es": "D46", "en": "D46" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "46" }
           },
           {
             "id": "d47",
             "label": { "es": "D47", "en": "D47" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "47" }
           },
           {
             "id": "d48",
             "label": { "es": "D48", "en": "D48" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "48" }
           },
           {
             "id": "d49",
             "label": { "es": "D49", "en": "D49" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "49" }
           },
           {
             "id": "d50",
             "label": { "es": "D50", "en": "D50" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "50" }
           },
           {
             "id": "d51",
             "label": { "es": "D51", "en": "D51" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "51" }
           },
           {
             "id": "d52",
             "label": { "es": "D52", "en": "D52" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "52" }
           },
           {
             "id": "d53",
             "label": { "es": "D53", "en": "D53" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "53" }
           },
           {
             "id": "d54",
             "label": { "es": "D54", "en": "D54" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "54" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d55",
             "label": { "es": "D55", "en": "D55" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "55" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d56",
             "label": { "es": "D56", "en": "D56" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "56" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d57",
             "label": { "es": "D57", "en": "D57" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "57" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d58",
             "label": { "es": "D58", "en": "D58" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "58" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d59",
             "label": { "es": "D59", "en": "D59" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "59" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d60",
             "label": { "es": "D60", "en": "D60" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "60" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d61",
             "label": { "es": "D61", "en": "D61" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "61" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d62",
             "label": { "es": "D62", "en": "D62" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "62" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d63",
             "label": { "es": "D63", "en": "D63" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "63" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d64",
             "label": { "es": "D64", "en": "D64" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "64" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d65",
             "label": { "es": "D65", "en": "D65" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "65" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d66",
             "label": { "es": "D66", "en": "D66" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "66" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d67",
             "label": { "es": "D67", "en": "D67" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "67" },
             "notes": "Conector de cámara; no usar como GPIO mientras se utiliza la cámara."
           },
           {
             "id": "d68",
             "label": { "es": "D68", "en": "D68" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "68" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "d69",
             "label": { "es": "D69", "en": "D69" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "69" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "d70",
             "label": { "es": "D70", "en": "D70" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "70" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "d71",
             "label": { "es": "D71", "en": "D71" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "71" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "d72",
             "label": { "es": "D72", "en": "D72" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "72" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "d73",
             "label": { "es": "D73", "en": "D73" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "73" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "d74",
             "label": { "es": "D74", "en": "D74" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "74" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "d75",
             "label": { "es": "D75", "en": "D75" },
-            "capabilities": ["digitalInput", "digitalOutput"],
+            "capabilities": ["digitalInput", "digitalOutput", "servo"],
             "symbol": { "arduino": "75" },
             "notes": "Conector de pantalla/cámara; no usar como GPIO con ese periférico activo."
           },
           {
             "id": "a0",
             "label": { "es": "A0", "en": "A0" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A0" }
           },
           {
             "id": "a1",
             "label": { "es": "A1", "en": "A1" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A1" }
           },
           {
             "id": "a2",
             "label": { "es": "A2", "en": "A2" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A2" }
           },
           {
             "id": "a3",
             "label": { "es": "A3", "en": "A3" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A3" }
           },
           {
             "id": "a4",
             "label": { "es": "A4", "en": "A4" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A4" }
           },
           {
             "id": "a5",
             "label": { "es": "A5", "en": "A5" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A5" }
           },
           {
             "id": "a6",
             "label": { "es": "A6", "en": "A6" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A6" }
           },
           {
             "id": "a7",
             "label": { "es": "A7", "en": "A7" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "servo"],
             "symbol": { "arduino": "A7" },
             "notes": "Compartido con entrada de micrófono del jack de audio."
           },
