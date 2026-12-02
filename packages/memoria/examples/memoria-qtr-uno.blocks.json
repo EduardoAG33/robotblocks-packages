@@ -662,7 +662,7 @@
   "lists": [],
   "projectSettings": { "locale": "es", "units": "metric" },
   "extensions": [
-    { "id": "org.robotblocks.arduino-uno", "version": "0.3.0" },
+    { "id": "org.robotblocks.arduino-uno", "version": "0.4.0" },
     { "id": "org.robotblocks.demo-board-io", "version": "1.3.0" },
     { "id": "org.robotblocks.linea-qtr", "version": "1.2.0" },
     { "id": "org.robotblocks.memoria", "version": "1.1.0" },

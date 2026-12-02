@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "org.robotblocks.dfrobot-firebeetle-esp32",
   "name": "FireBeetle ESP32 DFR0478",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": { "name": "Los Grises · GreyForge" },
   "minAppVersion": "0.4.0",
   "description": "DFRobot DFR0478, ESP-WROOM-32 y CH340. MicroPython vía Web Serial. Probada en hardware con GreyForge.",
@@ -39,7 +39,7 @@
         "name": "FireBeetle ESP32 DFR0478",
         "family": "esp32",
         "description": "Lógica de 3.3 V. LED D9/GPIO2. USB CH340. Pines flash y UART0 excluidos de selección.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
         "logicLevel": 3.3,
         "adcBits": 12,
         "pwm": { "bits": 10, "defaultFrequency": 5000 },
@@ -62,21 +62,21 @@
           {
             "id": "gpio25",
             "label": { "es": "D2 · GPIO25", "en": "D2 · GPIO25" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "25", "arduino": "25" },
             "notes": "ADC2: no disponible con WiFi activo."
           },
           {
             "id": "gpio26",
             "label": { "es": "D3 · GPIO26", "en": "D3 · GPIO26" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "26", "arduino": "26" },
             "notes": "ADC2: no disponible con WiFi activo."
           },
           {
             "id": "gpio27",
             "label": { "es": "D4 · GPIO27", "en": "D4 · GPIO27" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "27", "arduino": "27" },
             "notes": "ADC2: no disponible con WiFi activo."
           },
@@ -97,14 +97,14 @@
           {
             "id": "gpio13",
             "label": { "es": "D7 · GPIO13", "en": "D7 · GPIO13" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "13", "arduino": "13" },
             "notes": "ADC2: no disponible con WiFi activo."
           },
           {
             "id": "gpio5",
             "label": { "es": "D8 · GPIO5", "en": "D8 · GPIO5" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "5", "arduino": "5" },
             "notes": "Pin de strapping: no forzar su nivel durante arranque.",
             "strapping": true
@@ -112,7 +112,7 @@
           {
             "id": "gpio2",
             "label": { "es": "D9 / LED integrado · GPIO2", "en": "D9 / built-in LED · GPIO2" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "2", "arduino": "2" },
             "notes": "ADC2: no disponible con WiFi activo. LED integrado; alto enciende, bajo apaga."
           },
@@ -175,7 +175,7 @@
           {
             "id": "gpio15",
             "label": { "es": "A4 · GPIO15", "en": "A4 · GPIO15" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "15", "arduino": "15" },
             "notes": "ADC2: no disponible con WiFi activo. Pin de strapping: no forzar su nivel durante arranque.",
             "strapping": true
@@ -183,7 +183,7 @@
           {
             "id": "gpio0",
             "label": { "es": "IO0 · GPIO0", "en": "IO0 · GPIO0" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "0", "arduino": "0" },
             "notes": "ADC2: no disponible con WiFi activo. Pin de strapping: no forzar su nivel durante arranque.",
             "strapping": true
@@ -191,44 +191,44 @@
           {
             "id": "gpio18",
             "label": { "es": "SCK · GPIO18", "en": "SCK · GPIO18" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "18", "arduino": "18" }
           },
           {
             "id": "gpio23",
             "label": { "es": "MOSI · GPIO23", "en": "MOSI · GPIO23" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "23", "arduino": "23" }
           },
           {
             "id": "gpio19",
             "label": { "es": "MISO · GPIO19", "en": "MISO · GPIO19" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "19", "arduino": "19" }
           },
           {
             "id": "gpio21",
             "label": { "es": "SDA · GPIO21", "en": "SDA · GPIO21" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "21", "arduino": "21" }
           },
           {
             "id": "gpio22",
             "label": { "es": "SCL · GPIO22", "en": "SCL · GPIO22" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "22", "arduino": "22" }
           },
           {
             "id": "gpio14",
             "label": { "es": "BCLK · GPIO14", "en": "BCLK · GPIO14" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "14", "arduino": "14" },
             "notes": "ADC2: no disponible con WiFi activo."
           },
           {
             "id": "gpio12",
             "label": { "es": "MCLK · GPIO12", "en": "MCLK · GPIO12" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "12", "arduino": "12" },
             "notes": "ADC2: no disponible con WiFi activo. Pin de strapping: no forzar su nivel durante arranque.",
             "strapping": true
@@ -236,20 +236,20 @@
           {
             "id": "gpio4",
             "label": { "es": "DO · GPIO4", "en": "DO · GPIO4" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "analogInput", "servo"],
             "symbol": { "micropython": "4", "arduino": "4" },
             "notes": "ADC2: no disponible con WiFi activo."
           },
           {
             "id": "gpio16",
             "label": { "es": "DI · GPIO16", "en": "DI · GPIO16" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "16", "arduino": "16" }
           },
           {
             "id": "gpio17",
             "label": { "es": "LRCK · GPIO17", "en": "LRCK · GPIO17" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "micropython": "17", "arduino": "17" }
           }
         ]

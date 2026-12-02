@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "org.robotblocks.arduino-uno",
   "name": "Arduino UNO R3",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": { "name": "Los Grises · GreyForge" },
   "minAppVersion": "0.4.0",
   "description": "Lógica de 5 V. ADC 10 bits y PWM 8 bits. LED integrado D13. D0/D1 reservados a serie USB. Probada en hardware con GreyForge.",
@@ -36,7 +36,7 @@
         "name": "Arduino UNO R3",
         "family": "avr",
         "description": "Lógica de 5 V. ADC 10 bits y PWM 8 bits. LED integrado D13. D0/D1 reservados a serie USB.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
         "logicLevel": 5,
         "adcBits": 10,
         "pwm": { "bits": 8, "defaultFrequency": 490 },
@@ -65,7 +65,7 @@
           {
             "id": "d3",
             "label": { "es": "D3", "en": "D3" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "3" }
           },
           {
@@ -77,13 +77,13 @@
           {
             "id": "d5",
             "label": { "es": "D5", "en": "D5" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "5" }
           },
           {
             "id": "d6",
             "label": { "es": "D6", "en": "D6" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "6" }
           },
           {
@@ -101,19 +101,19 @@
           {
             "id": "d9",
             "label": { "es": "D9", "en": "D9" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "9" }
           },
           {
             "id": "d10",
             "label": { "es": "D10", "en": "D10" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "10" }
           },
           {
             "id": "d11",
             "label": { "es": "D11", "en": "D11" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "11" }
           },
           {

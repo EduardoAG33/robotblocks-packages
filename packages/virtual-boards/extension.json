@@ -3,7 +3,7 @@
   "id": "builtin.robot-lab",
   "name": "Tarjetas virtuales",
   "description": "Descriptores ficticios para practicar; no representan Teensy ni Arduino GIGA.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": { "name": "Los Grises · GreyForge" },
   "minAppVersion": "0.4.0",
   "requiredCapabilities": [],
@@ -18,12 +18,12 @@
         "id": "builtin.robot-lab:board",
         "name": "Tarjeta virtual · completa",
         "description": "Descriptor ficticio para explorar capacidades. No representa hardware ni ejecuta programas.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "i2c", "uart"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "i2c", "uart", "servo"],
         "resources": [
           {
             "id": "port-a",
             "label": { "es": "P1 · digital / PWM", "en": "P1 · digital / PWM" },
-            "capabilities": ["pwm", "digitalInput", "digitalOutput"]
+            "capabilities": ["pwm", "digitalInput", "digitalOutput", "servo"]
           },
           {
             "id": "port-b",
@@ -35,7 +35,7 @@
           {
             "id": "port-d",
             "label": { "es": "P2 · digital / PWM", "en": "P2 · digital / PWM" },
-            "capabilities": ["pwm", "digitalInput", "digitalOutput"]
+            "capabilities": ["pwm", "digitalInput", "digitalOutput", "servo"]
           },
           { "id": "port-e", "label": { "es": "A0 · analógico", "en": "A0 · analog" }, "capabilities": ["analogInput"] },
           {
@@ -55,9 +55,9 @@
         "id": "builtin.robot-lab:basic",
         "name": "Tarjeta virtual · básica",
         "description": "Descriptor ficticio reducido para comprobar reasignaciones.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
         "resources": [
-          { "id": "port-a", "label": { "es": "P1 · PWM", "en": "P1 · PWM" }, "capabilities": ["pwm"] },
+          { "id": "port-a", "label": { "es": "P1 · PWM", "en": "P1 · PWM" }, "capabilities": ["pwm", "servo"] },
           { "id": "port-b", "label": { "es": "A0 · analógico", "en": "A0 · analog" }, "capabilities": ["analogInput"] }
         ],
         "family": "virtual",

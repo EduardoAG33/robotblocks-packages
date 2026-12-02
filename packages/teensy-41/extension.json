@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "org.robotblocks.teensy-41",
   "name": "Teensy 4.1",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": { "name": "Los Grises · GreyForge" },
   "minAppVersion": "0.4.0",
   "description": "i.MX RT1062. Lógica de 3.3 V; NO tolerante a 5 V. ADC leído a 10 bits (hardware 12 bits), PWM de 8 bits por defecto. LED integrado pin 13. Probada en hardware con GreyForge.",
@@ -39,7 +39,7 @@
         "name": "Teensy 4.1",
         "family": "teensy",
         "description": "i.MX RT1062. Lógica de 3.3 V; NO tolerante a 5 V. ADC leído a 10 bits (hardware 12 bits), PWM de 8 bits por defecto. LED integrado pin 13.",
-        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+        "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
         "logicLevel": 3.3,
         "adcBits": 10,
         "pwm": { "bits": 8, "defaultFrequency": 4482 },
@@ -48,112 +48,112 @@
           {
             "id": "d0",
             "label": { "es": "0", "en": "0" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "0" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d1",
             "label": { "es": "1", "en": "1" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "1" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d2",
             "label": { "es": "2", "en": "2" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "2" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d3",
             "label": { "es": "3", "en": "3" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "3" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d4",
             "label": { "es": "4", "en": "4" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "4" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d5",
             "label": { "es": "5", "en": "5" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "5" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d6",
             "label": { "es": "6", "en": "6" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "6" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d7",
             "label": { "es": "7", "en": "7" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "7" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d8",
             "label": { "es": "8", "en": "8" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "8" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d9",
             "label": { "es": "9", "en": "9" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "9" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d10",
             "label": { "es": "10", "en": "10" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "10" },
             "notes": "PWM por defecto: 3611 Hz (aprox.)."
           },
           {
             "id": "d11",
             "label": { "es": "11", "en": "11" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "11" },
             "notes": "PWM por defecto: 3611 Hz (aprox.)."
           },
           {
             "id": "d12",
             "label": { "es": "12", "en": "12" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "12" },
             "notes": "PWM por defecto: 3611 Hz (aprox.)."
           },
           {
             "id": "d13",
             "label": { "es": "13", "en": "13" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "13" },
             "notes": "LED integrado; alto enciende, bajo apaga. No usar INPUT_PULLUP; comparte SPI SCK. PWM por defecto: 3611 Hz (aprox.)."
           },
           {
             "id": "d14",
             "label": { "es": "14 / A0", "en": "14 / A0" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A0" },
             "notes": "PWM por defecto: 3611 Hz (aprox.)."
           },
           {
             "id": "d15",
             "label": { "es": "15 / A1", "en": "15 / A1" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A1" },
             "notes": "PWM por defecto: 3611 Hz (aprox.)."
           },
@@ -172,14 +172,14 @@
           {
             "id": "d18",
             "label": { "es": "18 / A4", "en": "18 / A4" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A4" },
             "notes": "I2C Wire: SDA. PWM por defecto: 3611 Hz (aprox.)."
           },
           {
             "id": "d19",
             "label": { "es": "19 / A5", "en": "19 / A5" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A5" },
             "notes": "I2C Wire: SCL. PWM por defecto: 3611 Hz (aprox.)."
           },
@@ -198,28 +198,28 @@
           {
             "id": "d22",
             "label": { "es": "22 / A8", "en": "22 / A8" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A8" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d23",
             "label": { "es": "23 / A9", "en": "23 / A9" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A9" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d24",
             "label": { "es": "24 / A10", "en": "24 / A10" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A10" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d25",
             "label": { "es": "25 / A11", "en": "25 / A11" },
-            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "analogInput", "pwm", "servo"],
             "symbol": { "arduino": "A11" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
@@ -238,14 +238,14 @@
           {
             "id": "d28",
             "label": { "es": "28", "en": "28" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "28" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d29",
             "label": { "es": "29", "en": "29" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "29" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
@@ -270,7 +270,7 @@
           {
             "id": "d33",
             "label": { "es": "33", "en": "33" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "33" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
@@ -289,14 +289,14 @@
           {
             "id": "d36",
             "label": { "es": "36", "en": "36" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "36" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
           {
             "id": "d37",
             "label": { "es": "37", "en": "37" },
-            "capabilities": ["digitalInput", "digitalOutput", "pwm"],
+            "capabilities": ["digitalInput", "digitalOutput", "pwm", "servo"],
             "symbol": { "arduino": "37" },
             "notes": "PWM por defecto: 4482 Hz (aprox.)."
           },
