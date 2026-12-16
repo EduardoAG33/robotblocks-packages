@@ -39,4 +39,4 @@ for (const block of blocks) {
 }
 for (const pkg of ['lego-ev3-pybricks4', 'lego-ev3-pybricks4-devices'])
   assert.match(await readFile(`packages/${pkg}/README.md`, 'utf8'), /experimental/);
-console.log('EV3 Pybricks 4: 44 plantillas asíncronas, carga por USB y fuentes aprobados.');
+console.log('EV3 Pybricks 4: 45 plantillas asíncronas, carga por USB y fuentes aprobados.');
