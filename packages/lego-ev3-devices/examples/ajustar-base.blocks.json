@@ -1,0 +1,280 @@
+{
+  "formatVersion": 4,
+  "irVersion": 2,
+  "id": "ajustar-base",
+  "name": "Base motriz ? avance y giro a velocidad ajustada",
+  "board": { "definitionId": "org.robotblocks.lego-ev3:board", "bindings": {} },
+  "devices": [],
+  "programs": [
+    {
+      "id": "main",
+      "name": "Programa principal",
+      "processes": [
+        {
+          "id": "ajustar-base-lego-ev3-inicio",
+          "trigger": { "blockId": "core:start", "operation": "core:start", "fields": {} },
+          "body": {
+            "id": "ajustar-base-lego-ev3-3",
+            "blockId": "org.robotblocks.lego-ev3-devices:drive-config",
+            "operation": "org.robotblocks.lego-ev3-devices:drive-config",
+            "fields": {
+              "LEFT": "a",
+              "RIGHT": "b",
+              "LEFT_DIRECTION": "counterclockwise",
+              "RIGHT_DIRECTION": "clockwise"
+            },
+            "inputs": {
+              "DIAMETER": {
+                "id": "ajustar-base-lego-ev3-1",
+                "blockId": "core:number",
+                "operation": "core:number",
+                "fields": { "NUMBER": 56 },
+                "inputs": {},
+                "next": null
+              },
+              "TRACK": {
+                "id": "ajustar-base-lego-ev3-2",
+                "blockId": "core:number",
+                "operation": "core:number",
+                "fields": { "NUMBER": 114 },
+                "inputs": {},
+                "next": null
+              }
+            },
+            "next": {
+              "id": "ajustar-base-lego-ev3-6",
+              "blockId": "org.robotblocks.lego-ev3-devices:drive-settings",
+              "operation": "org.robotblocks.lego-ev3-devices:drive-settings",
+              "fields": {},
+              "inputs": {
+                "SPEED": {
+                  "id": "ajustar-base-lego-ev3-4",
+                  "blockId": "core:number",
+                  "operation": "core:number",
+                  "fields": { "NUMBER": 160 },
+                  "inputs": {},
+                  "next": null
+                },
+                "TURN": {
+                  "id": "ajustar-base-lego-ev3-5",
+                  "blockId": "core:number",
+                  "operation": "core:number",
+                  "fields": { "NUMBER": 60 },
+                  "inputs": {},
+                  "next": null
+                }
+              },
+              "next": {
+                "id": "ajustar-base-lego-ev3-8",
+                "blockId": "org.robotblocks.lego-ev3-devices:drive-straight",
+                "operation": "org.robotblocks.lego-ev3-devices:drive-straight",
+                "fields": {},
+                "inputs": {
+                  "MM": {
+                    "id": "ajustar-base-lego-ev3-7",
+                    "blockId": "core:number",
+                    "operation": "core:number",
+                    "fields": { "NUMBER": 250 },
+                    "inputs": {},
+                    "next": null
+                  }
+                },
+                "next": {
+                  "id": "ajustar-base-lego-ev3-10",
+                  "blockId": "org.robotblocks.lego-ev3-devices:drive-turn",
+                  "operation": "org.robotblocks.lego-ev3-devices:drive-turn",
+                  "fields": {},
+                  "inputs": {
+                    "ANGLE": {
+                      "id": "ajustar-base-lego-ev3-9",
+                      "blockId": "core:number",
+                      "operation": "core:number",
+                      "fields": { "NUMBER": 90 },
+                      "inputs": {},
+                      "next": null
+                    }
+                  },
+                  "next": {
+                    "id": "ajustar-base-lego-ev3-12",
+                    "blockId": "org.robotblocks.lego-ev3-devices:drive-straight",
+                    "operation": "org.robotblocks.lego-ev3-devices:drive-straight",
+                    "fields": {},
+                    "inputs": {
+                      "MM": {
+                        "id": "ajustar-base-lego-ev3-11",
+                        "blockId": "core:number",
+                        "operation": "core:number",
+                        "fields": { "NUMBER": -100 },
+                        "inputs": {},
+                        "next": null
+                      }
+                    },
+                    "next": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "detachedNodes": []
+    }
+  ],
+  "variables": [],
+  "lists": [],
+  "projectSettings": { "locale": "es", "units": "metric" },
+  "extensions": [
+    { "id": "org.robotblocks.lego-ev3", "version": "0.1.1" },
+    { "id": "org.robotblocks.lego-ev3-devices", "version": "0.5.0" }
+  ],
+  "editor": {
+    "adapter": "scratch-blocks",
+    "positions": { "ajustar-base-lego-ev3-inicio": { "x": 52, "y": 64 } },
+    "blockDefinitions": [
+      {
+        "id": "core:start",
+        "category": "core:events",
+        "label": { "es": "al iniciar", "en": "when started" },
+        "kind": "event",
+        "fields": [],
+        "inputs": [],
+        "operation": "core:start",
+        "tooltip": {
+          "es": "Genera código del programa. Consulta el resultado en la vista Código.",
+          "en": "Generates program code. See the result in the Code view."
+        },
+        "requiredCapabilities": []
+      },
+      {
+        "id": "core:number",
+        "category": "core:operators",
+        "label": { "es": "%NUMBER", "en": "%NUMBER" },
+        "kind": "reporter",
+        "fields": [{ "name": "NUMBER", "type": "number", "default": 50 }],
+        "inputs": [],
+        "operation": "core:number",
+        "tooltip": {
+          "es": "Genera código del programa. Consulta el resultado en la vista Código.",
+          "en": "Generates program code. See the result in the Code view."
+        },
+        "requiredCapabilities": [],
+        "output": "number"
+      },
+      {
+        "id": "org.robotblocks.lego-ev3-devices:drive-config",
+        "category": "org.robotblocks.lego-ev3-devices:motors",
+        "label": {
+          "es": "configurar base izq %LEFT sentido %LEFT_DIRECTION der %RIGHT sentido %RIGHT_DIRECTION rueda %DIAMETER mm eje %TRACK mm",
+          "en": "configure drive base left %LEFT direction %LEFT_DIRECTION right %RIGHT direction %RIGHT_DIRECTION wheel %DIAMETER mm track %TRACK mm"
+        },
+        "kind": "command",
+        "fields": [
+          {
+            "name": "LEFT",
+            "type": "string",
+            "default": "a",
+            "reference": { "kind": "resource", "capabilities": ["ev3MotorPort"] }
+          },
+          {
+            "name": "LEFT_DIRECTION",
+            "type": "string",
+            "default": "counterclockwise",
+            "options": [
+              { "label": { "es": "antihorario", "en": "counterclockwise" }, "value": "counterclockwise" },
+              { "label": { "es": "horario", "en": "clockwise" }, "value": "clockwise" }
+            ]
+          },
+          {
+            "name": "RIGHT",
+            "type": "string",
+            "default": "b",
+            "reference": { "kind": "resource", "capabilities": ["ev3MotorPort"] }
+          },
+          {
+            "name": "RIGHT_DIRECTION",
+            "type": "string",
+            "default": "clockwise",
+            "options": [
+              { "label": { "es": "horario", "en": "clockwise" }, "value": "clockwise" },
+              { "label": { "es": "antihorario", "en": "counterclockwise" }, "value": "counterclockwise" }
+            ]
+          }
+        ],
+        "inputs": [
+          { "name": "DIAMETER", "type": "number", "default": 56, "min": 1, "max": 1000 },
+          { "name": "TRACK", "type": "number", "default": 114, "min": 1, "max": 2000 }
+        ],
+        "operation": "org.robotblocks.lego-ev3-devices:drive-config",
+        "tooltip": {
+          "es": "Pybricks 2.0 EV3 microSD · experimental. Unidades indicadas. Grande y mediano usan Motor; no compartas una maniobra pendiente entre procesos.",
+          "en": "Pybricks 2.0 EV3 microSD · experimental. Units shown. Large and medium motors use Motor; do not share a pending maneuver between processes."
+        },
+        "requiredCapabilities": ["ev3MotorPort"],
+        "generators": {
+          "pybricks": {
+            "statement": "rb_drive_config({LEFT}, {RIGHT}, {DIAMETER}, {TRACK}, {LEFT_DIRECTION}, {RIGHT_DIRECTION}, {BLOCK_ID})"
+          }
+        }
+      },
+      {
+        "id": "org.robotblocks.lego-ev3-devices:drive-settings",
+        "category": "org.robotblocks.lego-ev3-devices:motors",
+        "label": {
+          "es": "base velocidad %SPEED mm/s giro %TURN grados/s",
+          "en": "drive base speed %SPEED mm/s turn %TURN degrees/s"
+        },
+        "kind": "command",
+        "fields": [],
+        "inputs": [
+          { "name": "SPEED", "type": "number", "default": 200, "min": 1, "max": 1500 },
+          { "name": "TURN", "type": "number", "default": 90, "min": 1, "max": 720 }
+        ],
+        "operation": "org.robotblocks.lego-ev3-devices:drive-settings",
+        "tooltip": {
+          "es": "Se aplica a «base avanzar» y «base girar». Colócalo después de «configurar base».",
+          "en": "Applies to «drive base straight» and «drive base turn». Place it after «configure drive base»."
+        },
+        "requiredCapabilities": ["ev3MotorPort"],
+        "generators": {
+          "pybricks": {
+            "statement": "rb_drive({BLOCK_ID}).stop()\nrb_drive({BLOCK_ID}).settings(straight_speed={SPEED}, turn_rate={TURN})"
+          }
+        }
+      },
+      {
+        "id": "org.robotblocks.lego-ev3-devices:drive-straight",
+        "category": "org.robotblocks.lego-ev3-devices:motors",
+        "label": { "es": "base avanzar %MM mm", "en": "drive base straight %MM mm" },
+        "kind": "command",
+        "fields": [],
+        "inputs": [{ "name": "MM", "type": "number", "default": 100, "min": -2147483648, "max": 2147483647 }],
+        "operation": "org.robotblocks.lego-ev3-devices:drive-straight",
+        "tooltip": {
+          "es": "Pybricks 2.0 EV3 microSD · experimental. Unidades indicadas. Grande y mediano usan Motor; no compartas una maniobra pendiente entre procesos.",
+          "en": "Pybricks 2.0 EV3 microSD · experimental. Units shown. Large and medium motors use Motor; do not share a pending maneuver between processes."
+        },
+        "requiredCapabilities": ["ev3MotorPort"],
+        "generators": {
+          "pybricks": { "cooperative": true, "statement": "await rb_drive_move(\"straight\", {MM}, {BLOCK_ID})" }
+        }
+      },
+      {
+        "id": "org.robotblocks.lego-ev3-devices:drive-turn",
+        "category": "org.robotblocks.lego-ev3-devices:motors",
+        "label": { "es": "base girar %ANGLE grados", "en": "drive base turn %ANGLE degrees" },
+        "kind": "command",
+        "fields": [],
+        "inputs": [{ "name": "ANGLE", "type": "number", "default": 90, "min": -2147483648, "max": 2147483647 }],
+        "operation": "org.robotblocks.lego-ev3-devices:drive-turn",
+        "tooltip": {
+          "es": "Pybricks 2.0 EV3 microSD · experimental. Unidades indicadas. Grande y mediano usan Motor; no compartas una maniobra pendiente entre procesos.",
+          "en": "Pybricks 2.0 EV3 microSD · experimental. Units shown. Large and medium motors use Motor; do not share a pending maneuver between processes."
+        },
+        "requiredCapabilities": ["ev3MotorPort"],
+        "generators": {
+          "pybricks": { "cooperative": true, "statement": "await rb_drive_move(\"turn\", {ANGLE}, {BLOCK_ID})" }
+        }
+      }
+    ]
+  }
+}

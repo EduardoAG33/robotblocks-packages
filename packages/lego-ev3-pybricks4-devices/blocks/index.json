@@ -377,6 +377,43 @@
     }
   },
   {
+    "id": "org.robotblocks.lego-ev3-pybricks4-devices:drive-settings",
+    "operation": "org.robotblocks.lego-ev3-pybricks4-devices:drive-settings",
+    "category": "org.robotblocks.lego-ev3-pybricks4-devices:motors",
+    "label": {
+      "es": "base velocidad %SPEED mm/s giro %TURN grados/s",
+      "en": "drive base speed %SPEED mm/s turn %TURN degrees/s"
+    },
+    "kind": "command",
+    "fields": [],
+    "inputs": [
+      {
+        "name": "SPEED",
+        "type": "number",
+        "default": 200,
+        "min": 1,
+        "max": 1500
+      },
+      {
+        "name": "TURN",
+        "type": "number",
+        "default": 90,
+        "min": 1,
+        "max": 720
+      }
+    ],
+    "requiredCapabilities": ["ev3MotorPort"],
+    "tooltip": {
+      "es": "Se aplica a «base avanzar» y «base girar». Colócalo después de «configurar base».",
+      "en": "Applies to «drive base straight» and «drive base turn». Place it after «configure drive base»."
+    },
+    "generators": {
+      "pybricks": {
+        "statement": "rb_drive({BLOCK_ID}).settings(straight_speed={SPEED}, turn_rate={TURN})"
+      }
+    }
+  },
+  {
     "id": "org.robotblocks.lego-ev3-pybricks4-devices:drive-straight",
     "operation": "org.robotblocks.lego-ev3-pybricks4-devices:drive-straight",
     "category": "org.robotblocks.lego-ev3-pybricks4-devices:motors",
