@@ -1,5 +1,18 @@
 # EV3: motores, sensores y ladrillo · experimental
 
+## Velocidad de la base (0.5.0)
+
+Después de «configurar base», usa «base velocidad» para ajustar la velocidad de
+avance (200 mm/s por defecto) y de giro (90 grados/s por defecto). Se aplica a
+«base avanzar» y «base girar» y conserva las aceleraciones. En Pybricks 2.0
+la base se detiene antes de cambiar los ajustes.
+
+Ejemplo: [ajustar la base](examples/ajustar-base.blocks.json).
+
+**Drive base speed:** place this block after «configure drive base». It sets the
+default speed for straight moves (200 mm/s) and turns (90 degrees/s), preserving
+acceleration. With Pybricks 2.0 the block stops the drive base first.
+
 ## Bloques para EV3-G (0.4.0)
 
 | EV3-G                         | GreyForge                                          |
@@ -30,7 +43,7 @@ Nano A4 SDA → EV3 pin 6; Nano A5 SCL → EV3 pin 5; GND común. **No conectar 
 de 4.3 V al Nano.** Pull-up y tensión pendientes de confirmación física.
 Ver `docs/COMUNICACION.md` de la app y `packages/i2c/README.md` para el protocolo.
 
-27 bloques declarativos para `lego-ev3` con microSD Pybricks **2.0**.
+28 bloques declarativos para `lego-ev3` con microSD Pybricks **2.0**.
 Grupo de catálogo `actuators`, categorías de paleta Motores, Sensores y Ladrillo
 (igual que SPIKE: el esquema tiene un único grupo por paquete).
 Solo plantillas de texto; sin JavaScript, eval, drivers ni código ejecutado desde paquetes.

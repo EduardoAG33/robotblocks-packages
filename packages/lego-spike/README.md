@@ -1,5 +1,17 @@
 # SPIKE: motores, sensores y hub · experimental
 
+## Velocidad de la base (0.2.0)
+
+Después de «configurar base», usa «base velocidad» para ajustar la velocidad de
+avance (200 mm/s por defecto) y de giro (90 grados/s por defecto). Se aplica a
+«base avanzar» y «base girar» y conserva las aceleraciones.
+
+Ejemplo: [ajustar la base](examples/ajustar-base.blocks.json).
+
+**Drive base speed:** place this block after «configure drive base». It sets the
+default speed for straight moves (200 mm/s) and turns (90 degrees/s), preserving
+acceleration.
+
 Paquete declarativo `org.robotblocks.lego-spike`, exclusivo de
 `org.robotblocks.lego-spike-prime:board`. Biblioteca en grupo `actuators`; las
 categorías internas separan Motores, Sensores y Hub. Sin JavaScript, eval ni

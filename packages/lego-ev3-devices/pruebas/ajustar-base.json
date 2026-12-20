@@ -1,0 +1,49 @@
+{
+  "titulo": "Base motriz ? avance y giro a velocidad ajustada",
+  "tarjetas": ["lego-ev3"],
+  "programa": [
+    [
+      ":drive-config",
+      {
+        "LEFT": "a",
+        "RIGHT": "b",
+        "LEFT_DIRECTION": "counterclockwise",
+        "RIGHT_DIRECTION": "clockwise"
+      },
+      {
+        "DIAMETER": 56,
+        "TRACK": 114
+      }
+    ],
+    [
+      ":drive-settings",
+      {},
+      {
+        "SPEED": 160,
+        "TURN": 60
+      }
+    ],
+    [
+      ":drive-straight",
+      {},
+      {
+        "MM": 250
+      }
+    ],
+    [
+      ":drive-turn",
+      {},
+      {
+        "ANGLE": 90
+      }
+    ],
+    [
+      ":drive-straight",
+      {},
+      {
+        "MM": -100
+      }
+    ]
+  ],
+  "ejemplo": "lego-ev3"
+}

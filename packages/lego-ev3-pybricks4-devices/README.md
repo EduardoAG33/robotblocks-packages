@@ -1,6 +1,18 @@
 # EV3 con Pybricks 4: motores, sensores y ladrillo · experimental
 
-44 bloques declarativos para la tarjeta `lego-ev3-pybricks4` (firmware Pybricks 4.1 o
+## Velocidad de la base (0.2.0)
+
+Después de «configurar base», usa «base velocidad» para ajustar la velocidad de
+avance (200 mm/s por defecto) y de giro (90 grados/s por defecto). Se aplica a
+«base avanzar» y «base girar» y conserva las aceleraciones.
+
+Ejemplo: [ajustar la base](examples/ajustar-base.blocks.json).
+
+**Drive base speed:** place this block after «configure drive base». It sets the
+default speed for straight moves (200 mm/s) and turns (90 degrees/s), preserving
+acceleration.
+
+45 bloques declarativos para la tarjeta `lego-ev3-pybricks4` (firmware Pybricks 4.1 o
 posterior, sin microSD). Son los mismos bloques que `lego-ev3-devices`, con las plantillas
 adaptadas a Pybricks 4. Son solo plantillas de texto: sin JavaScript, eval, drivers ni código
 ejecutado desde paquetes.

@@ -18,7 +18,7 @@ assert.deepEqual(
 assert(hub.resources.every((r) => !r.symbol?.micropython && !r.symbol?.arduino));
 assert.deepEqual(module.supportedBoards, [hub.id]);
 const blocks = JSON.parse(await readFile('packages/lego-spike/blocks/index.json', 'utf8'));
-assert.equal(blocks.length, 25);
+assert.equal(blocks.length, 26);
 for (const block of blocks) {
   assert.deepEqual(Object.keys(block.generators), ['pybricks']);
   const template = block.generators.pybricks;
